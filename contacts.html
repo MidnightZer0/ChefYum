@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacts – ChefYum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/menu.js" defer></script>
+</head>
+<body>
+
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html" aria-label="ChefYum – Home">
+        <!-- LOGO: put <img src="images/logo.png" alt=""> inside this span and add class "has-logo".
+             alt stays empty because the link is already named "ChefYum – Home". -->
+        <span class="logo-slot" aria-hidden="true"></span>
+        <span class="brand-name" aria-hidden="true">ChefYum</span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        Menu
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main" data-open="false">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="subscription.html">Subscription</a></li>
+          <li><a href="about-us.html">About Us</a></li>
+          <li><a href="contacts.html" aria-current="page">Contacts</a></li>
+          <li><a href="products.html">Products</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="page-head"><div class="wrap"><h1>Contacts</h1></div></div>
+
+    <!-- Section 1: replace the hidden h2 with a real heading and the placeholder blocks with your content -->
+    <section class="band" aria-labelledby="contacts-s1">
+      <div class="wrap">
+        <h2 id="contacts-s1" class="sr-only">Contacts section 1</h2>
+        <div aria-hidden="true">
+        <div class="split"><div class="slot tall"></div><div class="slot tall"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: replace the hidden h2 with a real heading and the placeholder blocks with your content -->
+    <section class="band tint" aria-labelledby="contacts-s2">
+      <div class="wrap">
+        <h2 id="contacts-s2" class="sr-only">Contacts section 2</h2>
+        <div aria-hidden="true">
+        <div class="slot media"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <div>
+        <a class="brand" href="index.html" aria-label="ChefYum – Home">
+          <span class="logo-slot" aria-hidden="true"></span>
+          <span class="brand-name" aria-hidden="true">ChefYum</span>
+        </a>
+      </div>
+
+      <nav aria-labelledby="footer-pages">
+        <h2 id="footer-pages">Pages</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="subscription.html">Subscription</a></li>
+          <li><a href="about-us.html">About Us</a></li>
+          <li><a href="contacts.html">Contacts</a></li>
+          <li><a href="products.html">Products</a></li>
+        </ul>
+      </nav>
+
+      <!-- Footer column 2: replace this slot with
+           <nav aria-labelledby="footer-col2"><h2 id="footer-col2">Heading</h2><ul><li><a href="page.html">Link</a></li></ul></nav> -->
+      <div class="slot" aria-hidden="true"></div>
+
+      <!-- Footer column 3: same pattern, use id="footer-col3" -->
+      <div class="slot" aria-hidden="true"></div>
+    </div>
+    <div class="wrap legal">© 2026 ChefYum</div>
+  </footer>
+
+</body>
+</html>
