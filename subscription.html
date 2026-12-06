@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Subscription – ChefYum</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Inter:wght@400;500;600&display=swap">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/styles.css">
   <script>document.documentElement.classList.add('js');</script>
   <script src="js/menu.js" defer></script>
+  <script src="js/cookie-banner.js" defer></script>
+  <script src="js/subscription.js" defer></script>
 </head>
 <body>
 
@@ -18,9 +18,7 @@
   <header class="site-header">
     <div class="wrap bar">
       <a class="brand" href="index.html" aria-label="ChefYum – Home">
-        <!-- LOGO: put <img src="images/logo.png" alt=""> inside this span and add class "has-logo".
-             alt stays empty because the link is already named "ChefYum – Home". -->
-        <span class="logo-slot" aria-hidden="true"></span>
+        <span class="logo-slot" aria-hidden="true"><img src="images/logo.svg" alt=""></span>
         <span class="brand-name" aria-hidden="true">ChefYum</span>
       </a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
@@ -42,42 +40,98 @@
   <main id="main" tabindex="-1">
     <div class="page-head"><div class="wrap"><h1>Subscription</h1></div></div>
 
-    <!-- Section 1: replace the hidden h2 with a real heading and the placeholder blocks with your content -->
-    <section class="band" aria-labelledby="subscription-s1">
+    <section class="band">
       <div class="wrap">
-        <h2 id="subscription-s1" class="sr-only">Subscription section 1</h2>
-        <div aria-hidden="true">
-        <div class="slot wide"></div>
+        <div class="prose">
+          <p>ChefYum provides three subscription options so you can find the perfect
+            plan that suits you. Explore our plans below.
+          </p>
         </div>
       </div>
     </section>
 
-    <!-- Section 2: replace the hidden h2 with a real heading and the placeholder blocks with your content -->
     <section class="band tint" aria-labelledby="subscription-s2">
       <div class="wrap">
-        <h2 id="subscription-s2" class="sr-only">Subscription section 2</h2>
-        <div aria-hidden="true">
-        <div class="section-title"></div><div class="grid3"><div class="slot tall"></div><div class="slot tall"></div><div class="slot tall"></div></div>
-        </div>
+        <h2 id="subscription-s2" class="section-title">Choose your plan</h2>
+        <form id="plan-form" action="#" method="post">
+          <fieldset class="plan-picker">
+            <legend class="sr-only">Subscription plan</legend>
+            <div class="grid3">
+
+              <label class="plan">
+                <input type="radio" name="plan" value="trial" checked aria-describedby="plan-trial-desc">
+                <span class="plan-selected" aria-hidden="true">✓ Selected</span>
+                <span class="plan-name">1-month free trial</span>
+                <span class="plan-price">€0 <span class="plan-period">for 1 month</span></span>
+                <span id="plan-trial-desc" class="plan-desc">Try all features for free. After one month the
+                  trial automatically becomes a monthly subscription (€9.99/month) unless you cancel before.</span>
+              </label>
+
+              <label class="plan">
+                <input type="radio" name="plan" value="monthly" aria-describedby="plan-monthly-desc">
+                <span class="plan-selected" aria-hidden="true">✓ Selected</span>
+                <span class="plan-name">Monthly subscription</span>
+                <span class="plan-price">€9.99 <span class="plan-period">per month</span></span>
+                <span id="plan-monthly-desc" class="plan-desc">Full access to all recipes, meal plans and
+                  nutrition tracking. Cancel any time before the end of the month.</span>
+              </label>
+
+              <label class="plan">
+                <input type="radio" name="plan" value="yearly" aria-describedby="plan-yearly-desc">
+                <span class="plan-selected" aria-hidden="true">✓ Selected</span>
+                <span class="plan-name">Yearly subscription</span>
+                <span class="plan-price">€99.99 <span class="plan-period">per year</span></span>
+                <span id="plan-yearly-desc" class="plan-desc">Everything from the monthly plan, but you save
+                  over 15% (about €8.33/month). Paid once a year.</span>
+              </label>
+
+            </div>
+          </fieldset>
+
+          <div class="field plan-consent">
+            <div class="check-row">
+              <input type="checkbox" id="plan-license" name="license" required
+                     aria-describedby="plan-license-error">
+              <label for="plan-license">I accept the <a href="license.html">ChefYum License</a> and have read
+                the <a href="privacy.html">Privacy Policy</a>. <span class="req" aria-hidden="true">*</span></label>
+            </div>
+            <p id="plan-license-error" class="error-msg"></p>
+          </div>
+
+          <button class="btn" type="submit">Subscribe</button>
+        </form>
       </div>
     </section>
 
-    <!-- Section 3: replace the hidden h2 with a real heading and the placeholder blocks with your content -->
-    <section class="band" aria-labelledby="subscription-s3">
+    <section class="band" aria-labelledby="subscription-faq">
       <div class="wrap">
-        <h2 id="subscription-s3" class="sr-only">Subscription section 3</h2>
-        <div aria-hidden="true">
-        <div class="section-title"></div><div class="grid4"><div class="slot wide"></div><div class="slot wide"></div><div class="slot wide"></div><div class="slot wide"></div></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 4: replace the hidden h2 with a real heading and the placeholder blocks with your content -->
-    <section class="band tint" aria-labelledby="subscription-s4">
-      <div class="wrap">
-        <h2 id="subscription-s4" class="sr-only">Subscription section 4</h2>
-        <div aria-hidden="true">
-        <div class="slot tall"></div>
+        <h2 id="subscription-faq" class="section-title">Frequently asked questions</h2>
+        <div class="faq">
+          <div class="faq-item">
+            <h3>Can I cancel my subscription at any time?</h3>
+            <p>Yes. You can cancel your subscription at any time. You will be able to use the full functionality 
+              until the current billing period ends.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How can I cancel my subscription?</h3>
+            <p>You can cancel at any time using your account settings or via our
+              <a href="contacts.html">contact page</a>.</p>
+          </div>
+          <div class="faq-item">
+            <h3>On how many devices can I use ChefYum?</h3>
+            <p>You can use the app on up to three of your own devices at the same time, plus the web version
+              in your browser. Sharing your account with other people is not allowed, see our
+              <a href="license.html">License</a>.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What happens to my recipes when I cancel?</h3>
+            <p>Your own recipes, notes and meal plans stay private. You can export them for up to 30 days after
+              your subscription ends. After that, your data is deleted.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Which payment methods can I use?</h3>
+            <p>You can pay by credit card, PayPal or SEPA direct debit.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -85,32 +139,19 @@
 
   <footer class="site-footer">
     <div class="wrap foot">
-      <div>
-        <a class="brand" href="index.html" aria-label="ChefYum – Home">
-          <span class="logo-slot" aria-hidden="true"></span>
-          <span class="brand-name" aria-hidden="true">ChefYum</span>
-        </a>
-      </div>
 
-      <nav aria-labelledby="footer-pages">
-        <h2 id="footer-pages">Pages</h2>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="subscription.html">Subscription</a></li>
-          <li><a href="about-us.html">About Us</a></li>
-          <li><a href="contacts.html">Contacts</a></li>
-          <li><a href="products.html">Products</a></li>
+      <nav aria-label="Footer">
+        <ul class="foot-links">
+          <li><a href="accessibility.html">Accessibility</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="sources.html">Sources and Licenses</a></li>
+          <li><a href="license.html">License</a></li>
+          <li><a href="imprint.html">Imprint</a></li>
+          <li><button type="button" class="foot-link-btn" data-cookie-settings hidden>Cookie settings</button></li>
         </ul>
       </nav>
-
-      <!-- Footer column 2: replace this slot with
-           <nav aria-labelledby="footer-col2"><h2 id="footer-col2">Heading</h2><ul><li><a href="page.html">Link</a></li></ul></nav> -->
-      <div class="slot" aria-hidden="true"></div>
-
-      <!-- Footer column 3: same pattern, use id="footer-col3" -->
-      <div class="slot" aria-hidden="true"></div>
     </div>
-    <div class="wrap legal">© 2026 ChefYum</div>
+    <div class="wrap legal">© ChefYum 2026. All rights reserved.</div>
   </footer>
 
 </body>

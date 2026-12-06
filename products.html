@@ -4,12 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Products – ChefYum</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Inter:wght@400;500;600&display=swap">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/styles.css">
   <script>document.documentElement.classList.add('js');</script>
   <script src="js/menu.js" defer></script>
+  <script src="js/cookie-banner.js" defer></script>
 </head>
 <body>
 
@@ -18,9 +17,7 @@
   <header class="site-header">
     <div class="wrap bar">
       <a class="brand" href="index.html" aria-label="ChefYum – Home">
-        <!-- LOGO: put <img src="images/logo.png" alt=""> inside this span and add class "has-logo".
-             alt stays empty because the link is already named "ChefYum – Home". -->
-        <span class="logo-slot" aria-hidden="true"></span>
+        <span class="logo-slot" aria-hidden="true"><img src="images/logo.svg" alt=""></span>
         <span class="brand-name" aria-hidden="true">ChefYum</span>
       </a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
@@ -42,32 +39,170 @@
   <main id="main" tabindex="-1">
     <div class="page-head"><div class="wrap"><h1>Products</h1></div></div>
 
-    <!-- Section 1: replace the hidden h2 with a real heading and the placeholder blocks with your content -->
     <section class="band" aria-labelledby="products-s1">
       <div class="wrap">
-        <h2 id="products-s1" class="sr-only">Products section 1</h2>
-        <div aria-hidden="true">
-        <div class="slot wide"></div>
+        <h2 id="products-s1" class="section-title">A meal kit for every taste</h2>
+        <div class="prose">
+          <p>At ChefYum, we believe everyone deserves delicious variety that fits their diet, without spending
+             extra time and effort. That's why we create meal kits with quick, easy and healthy recipes for
+              every way of eating, whether vegan, vegetarian, gluten-free or anything in between.</p>
         </div>
       </div>
     </section>
 
-    <!-- Section 2: replace the hidden h2 with a real heading and the placeholder blocks with your content -->
-    <section class="band tint" aria-labelledby="products-s2">
+    <section class="band tint" aria-labelledby="products-app">
       <div class="wrap">
-        <h2 id="products-s2" class="sr-only">Products section 2</h2>
-        <div aria-hidden="true">
-        <div class="section-title"></div><div class="grid3"><div class="slot card"><div class="thumb"></div><div class="body"><div class="line mid"></div><div class="line short"></div></div></div><div class="slot card"><div class="thumb"></div><div class="body"><div class="line mid"></div><div class="line short"></div></div></div><div class="slot card"><div class="thumb"></div><div class="body"><div class="line mid"></div><div class="line short"></div></div></div><div class="slot card"><div class="thumb"></div><div class="body"><div class="line mid"></div><div class="line short"></div></div></div><div class="slot card"><div class="thumb"></div><div class="body"><div class="line mid"></div><div class="line short"></div></div></div><div class="slot card"><div class="thumb"></div><div class="body"><div class="line mid"></div><div class="line short"></div></div></div></div>
+        <h2 id="products-app" class="section-title">The ChefYum app</h2>
+        <div class="prose">
+          <p>The ChefYum app guides you through every recipe
+            step by step and helps you plan, cook and track your meals.</p>
+        </div>
+        <div class="grid3">
+          <div class="box">
+            <h3>Features</h3>
+            <ul>
+              <li>Step-by-step recipes for every meal kit</li>
+              <li>Weekly meal planning</li>
+              <li>Nutrition tracking</li>
+              <li>Automatic shopping lists</li>
+              <li>Allergen and diet filter</li>
+              <li>Save and edit your own recipes</li>
+            </ul>
+          </div>
+          <div class="box">
+            <h3>Made for</h3>
+            <ul>
+              <li>Cooking beginners who want to learn</li>
+              <li>Busy people who want quick healthy meals</li>
+              <li>People with special diets, allergies or intolerances</li>
+              <li>Anyone who wants to eat healthier and keep track of their nutrition</li>
+            </ul>
+          </div>
+          <div class="box">
+            <h3>Available on</h3>
+            <ul>
+              <li>iOS app</li>
+              <li>Android app</li>
+              <li>Web version in any current browser</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Section 3: replace the hidden h2 with a real heading and the placeholder blocks with your content -->
-    <section class="band" aria-labelledby="products-s3">
+    <section class="band" aria-labelledby="products-s2">
       <div class="wrap">
-        <h2 id="products-s3" class="sr-only">Products section 3</h2>
-        <div aria-hidden="true">
-        <div class="split"><div class="slot tall"></div><div class="slot tall"></div></div>
+        <h2 id="products-s2" class="section-title">Our meal kits</h2>
+        <div class="grid3 kits">
+          <div class="card kit">
+            <span class="kit-icon" aria-hidden="true">🍗</span>
+            <div class="body">
+              <h3>Classic</h3>
+              <p>Our all-round meal kit with meat, fish and vegetables. Balanced, varied recipes for anyone without special dietary needs.</p>
+              <ul class="kit-tags" aria-label="Highlights">
+                <li>Meat &amp; fish</li>
+                <li>Family favourite</li>
+              </ul>
+            </div>
+          </div>
+          <div class="card kit">
+            <span class="kit-icon" aria-hidden="true">🥕</span>
+            <div class="body">
+              <h3>Vegetarian</h3>
+              <p>No meat or fish, but plenty of fresh vegetables, cheese, eggs and legumes for colourful, filling meals.</p>
+              <ul class="kit-tags" aria-label="Highlights">
+                <li>Meat-free</li>
+                <li>High in fibre</li>
+              </ul>
+            </div>
+          </div>
+          <div class="card kit">
+            <span class="kit-icon" aria-hidden="true">🌱</span>
+            <div class="body">
+              <h3>Vegan</h3>
+              <p>100% plant-based: no meat, fish, dairy or eggs. Full of protein from tofu, lentils, beans and nuts.</p>
+              <ul class="kit-tags" aria-label="Highlights">
+                <li>Plant-based</li>
+                <li>Dairy-free</li>
+              </ul>
+            </div>
+          </div>
+          <div class="card kit">
+            <span class="kit-icon" aria-hidden="true">🐟</span>
+            <div class="body">
+              <h3>Pescatarian</h3>
+              <p>No meat, but fish and seafood alongside lots of fresh vegetables. Rich in omega-3 fatty acids.</p>
+              <ul class="kit-tags" aria-label="Highlights">
+                <li>Fish &amp; seafood</li>
+                <li>Omega-3</li>
+              </ul>
+            </div>
+          </div>
+          <div class="card kit">
+            <span class="kit-icon" aria-hidden="true">🌾</span>
+            <div class="body">
+              <h3>Gluten-free</h3>
+              <p>All recipes are made without wheat, barley or rye, using rice, potatoes, quinoa and other gluten-free ingredients.</p>
+              <ul class="kit-tags" aria-label="Highlights">
+                <li>No wheat</li>
+                <li>Coeliac-friendly</li>
+              </ul>
+            </div>
+          </div>
+          <div class="card kit">
+            <span class="kit-icon" aria-hidden="true">🥛</span>
+            <div class="body">
+              <h3>Lactose-free</h3>
+              <p>Free from lactose: we use lactose-free dairy and plant-based alternatives, so you can enjoy creamy dishes too.</p>
+              <ul class="kit-tags" aria-label="Highlights">
+                <li>No lactose</li>
+                <li>Creamy alternatives</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band tint" aria-labelledby="products-s3">
+      <div class="wrap">
+        <h2 id="products-s3" class="section-title">Allergens and nutrition information</h2>
+        <div class="split">
+          <div class="box">
+            <h3>The 14 main allergens</h3>
+            <p>Every ChefYum recipe clearly marks which of the 14 main allergens it contains:</p>
+            <ul class="allergen-list">
+              <li>Cereals containing gluten</li>
+              <li>Crustaceans</li>
+              <li>Eggs</li>
+              <li>Fish</li>
+              <li>Peanuts</li>
+              <li>Soybeans</li>
+              <li>Milk (incl. lactose)</li>
+              <li>Nuts</li>
+              <li>Celery</li>
+              <li>Mustard</li>
+              <li>Sesame seeds</li>
+              <li>Sulphites</li>
+              <li>Lupin</li>
+              <li>Molluscs</li>
+            </ul>
+          </div>
+          <div class="box">
+            <h3>Nutrition facts</h3>
+            <p>For every recipe, the ChefYum app shows the nutrition values per portion, so you can plan
+              your meals and keep track of your nutrition:</p>
+            <ul>
+              <li>Energy (kcal)</li>
+              <li>Protein</li>
+              <li>Fat, of which saturated fat</li>
+              <li>Carbohydrates, of which sugars</li>
+              <li>Salt</li>
+            </ul>
+            <p>You can also filter recipes by allergens, so that only meals that are safe for you are shown.</p>
+          </div>
+        </div>
+        <div class="prose">
         </div>
       </div>
     </section>
@@ -75,32 +210,19 @@
 
   <footer class="site-footer">
     <div class="wrap foot">
-      <div>
-        <a class="brand" href="index.html" aria-label="ChefYum – Home">
-          <span class="logo-slot" aria-hidden="true"></span>
-          <span class="brand-name" aria-hidden="true">ChefYum</span>
-        </a>
-      </div>
 
-      <nav aria-labelledby="footer-pages">
-        <h2 id="footer-pages">Pages</h2>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="subscription.html">Subscription</a></li>
-          <li><a href="about-us.html">About Us</a></li>
-          <li><a href="contacts.html">Contacts</a></li>
-          <li><a href="products.html">Products</a></li>
+      <nav aria-label="Footer">
+        <ul class="foot-links">
+          <li><a href="accessibility.html">Accessibility</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="sources.html">Sources and Licenses</a></li>
+          <li><a href="license.html">License</a></li>
+          <li><a href="imprint.html">Imprint</a></li>
+          <li><button type="button" class="foot-link-btn" data-cookie-settings hidden>Cookie settings</button></li>
         </ul>
       </nav>
-
-      <!-- Footer column 2: replace this slot with
-           <nav aria-labelledby="footer-col2"><h2 id="footer-col2">Heading</h2><ul><li><a href="page.html">Link</a></li></ul></nav> -->
-      <div class="slot" aria-hidden="true"></div>
-
-      <!-- Footer column 3: same pattern, use id="footer-col3" -->
-      <div class="slot" aria-hidden="true"></div>
     </div>
-    <div class="wrap legal">© 2026 ChefYum</div>
+    <div class="wrap legal">© ChefYum 2026. All rights reserved.</div>
   </footer>
 
 </body>

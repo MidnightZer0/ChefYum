@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accessibility – ChefYum</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/menu.js" defer></script>
+  <script src="js/cookie-banner.js" defer></script>
+  <script src="js/review-date.js" defer></script>
+</head>
+<body>
+
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html" aria-label="ChefYum – Home">
+        <span class="logo-slot" aria-hidden="true"><img src="images/logo.svg" alt=""></span>
+        <span class="brand-name" aria-hidden="true">ChefYum</span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        Menu
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main" data-open="false">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="subscription.html">Subscription</a></li>
+          <li><a href="about-us.html">About Us</a></li>
+          <li><a href="contacts.html">Contacts</a></li>
+          <li><a href="products.html">Products</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="page-head"><div class="wrap"><h1>Accessibility</h1></div></div>
+
+    <section class="band" aria-labelledby="accessibility-s1">
+      <div class="wrap">
+        <h2 id="accessibility-s1" class="section-title">Accessibility Statement</h2>
+        <div class="prose">
+          <p>Our website is committed to providing a barrier-free experience to the widest possible audience.
+            We believe that no matter if you're using assistive technologies or not you should have an
+            easy and enjoyable experience with ChefYum. Therefore, we are actively working on making our website more
+            accessible every day. The goal of our website is to conform to the Web Content Accessibility Guidelines
+            (WCAG) 2.2 Level AA. 
+          </p>
+          <p><b>Legal basis: </b> This statement is prepared in accordance with the Austrian Accessibility Act (Barrierefreiheitsgesetz - BaFG). </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band tint">
+      <div class="wrap">
+        <div class="grid3">
+          <div class="box">
+            <h3>Compliance status</h3>
+            <p>ChefYum is partially compliant with Conformance Level AA of the “Web Content Accessibility Guidelines – WCAG 2.2”
+              due to the exemptions listed below.
+            </p>
+          </div>
+          <div class="box">
+            <h3>Preparation of this accessibility statement</h3>
+            <ul>
+              <li><b>Preparation date:</b> 4 December 2026</li>
+              <li>This statement was prepared based on a self-assessment done by the ChefYum team.</li>
+              <li><b>Last reviewed on:</b> <time id="review-date" datetime="2026-12-06">6 December 2026</time></li>
+            </ul>
+          </div>
+          <div class="box">
+            <h3>Tools and Testing</h3>
+            <ul>
+              <li>AXE DevTools browser extension</li>
+              <li>WAVE Web Accessibility Evaluation Tool</li>
+              <li>Manual keyboard navigation testing</li>
+              <li>Adobe Express color contrast analyzer</li>
+              <li>Screen reader testing with NVDA</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="accessibility-measures">
+      <div class="wrap">
+        <h2 id="accessibility-measures" class="section-title">Compliance measures</h2>
+        <div class="prose">
+          <p>The following measures have been implemented by the ChefYum
+             team to make our website accessible:</p>
+          <ul>
+            <li>Comprehensive heading and labeling structure for screen readers</li>
+            <li>Text contrast ratio of at least 4.5:1 across all pages</li>
+            <li>Text alternatives for all non-decorative images</li>
+            <li>Full keyboard navigation support</li>
+            <li>"Skip to main content" links for keyboard navigation</li>
+            <li>Videos can be paused and start paused if your device is set to reduce motion</li>
+            <li>Buttons and menu links are at least 24 x 24 pixels</li> 
+            <li>Links in text are underlined</li>
+            <li>Layout that works on small screens and when zoomed in</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="accessibility-s3">
+      <div class="wrap">
+        <h2 id="accessibility-s3" class="section-title">Non-accessible content</h2>
+        <div class="prose">
+          <p>Some older media content and sections created by users may not comply with our
+            chosen accessibility standard. We are continuously working on improvements.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="accessibility-s4">
+      <div class="wrap">
+        <h2 id="accessibility-s4" class="section-title">Feedback and contact</h2>
+        <div class="prose">
+          <p>In case of any uncertainties and concerns please do not hesitate to contact us.
+             You can report barriers at:
+          </p>
+          <ul>
+              <li><b>Phone number:</b> <a href="tel:+4310000000">+43 1 000 0000</a></li>
+              <li><b>Email address:</b> <a href="mailto:support@chefyum.example">support@chefyum.example</a></li>
+              <li><b>Visit us:</b> Gewürzgasse 21, 1060 Wien</li>
+              <li><b>Our <a href="contacts.html">contact page</a></b></li>
+          </ul>
+          <p>We aim to respond within 5 business days.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="accessibility-s5">
+      <div class="wrap">
+        <h2 id="accessibility-s5" class="section-title">Enforcement procedure</h2>
+        <div class="prose">
+          <p>If an inquiry is not answered by the ChefYum team in the above mentioned time period 
+            or if the response is not satisfactory, you may file a complaint with the Austrian
+            Sozialministeriumservice. 
+            More information is available on the website of the <a href="https://www.sozialministeriumservice.at">Sozialministeriumservice</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+
+      <nav aria-label="Footer">
+        <ul class="foot-links">
+          <li><a href="accessibility.html" aria-current="page">Accessibility</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="sources.html">Sources and Licenses</a></li>
+          <li><a href="license.html">License</a></li>
+          <li><a href="imprint.html">Imprint</a></li>
+          <li><button type="button" class="foot-link-btn" data-cookie-settings hidden>Cookie settings</button></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="wrap legal">© ChefYum 2026. All rights reserved.</div>
+  </footer>
+
+</body>
+</html>

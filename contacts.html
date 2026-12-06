@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contacts – ChefYum</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Inter:wght@400;500;600&display=swap">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/styles.css">
   <script>document.documentElement.classList.add('js');</script>
   <script src="js/menu.js" defer></script>
+  <script src="js/cookie-banner.js" defer></script>
+  <script src="js/contact-form.js" defer></script>
 </head>
 <body>
 
@@ -18,9 +18,7 @@
   <header class="site-header">
     <div class="wrap bar">
       <a class="brand" href="index.html" aria-label="ChefYum – Home">
-        <!-- LOGO: put <img src="images/logo.png" alt=""> inside this span and add class "has-logo".
-             alt stays empty because the link is already named "ChefYum – Home". -->
-        <span class="logo-slot" aria-hidden="true"></span>
+        <span class="logo-slot" aria-hidden="true"><img src="images/logo.svg" alt=""></span>
         <span class="brand-name" aria-hidden="true">ChefYum</span>
       </a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
@@ -42,56 +40,103 @@
   <main id="main" tabindex="-1">
     <div class="page-head"><div class="wrap"><h1>Contacts</h1></div></div>
 
-    <!-- Section 1: replace the hidden h2 with a real heading and the placeholder blocks with your content -->
     <section class="band" aria-labelledby="contacts-s1">
       <div class="wrap">
-        <h2 id="contacts-s1" class="sr-only">Contacts section 1</h2>
-        <div aria-hidden="true">
-        <div class="split"><div class="slot tall"></div><div class="slot tall"></div></div>
+        <h2 id="contacts-s1" class="section-title">Contact information</h2>
+        <div class="split">
+          <div class="box contact-card">
+            <h3>Contact details</h3>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+                </span>
+                <span>
+                  <span class="contact-label">Phone number</span>
+                  <a href="tel:+4310000000">+43 1 000 0000</a>
+                </span>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                </span>
+                <span>
+                  <span class="contact-label">Email address</span>
+                  <a href="mailto:support@chefyum.example">support@chefyum.example</a>
+                </span>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                </span>
+                <span>
+                  <span class="contact-label">Address</span>
+                  <span>ChefYum GmbH<br>Gewürzgasse 21<br>1060 Wien, Austria</span>
+                </span>
+              </li>
+            </ul>
+          </div>
+          <img class="photo-box"
+               src="images/headquarters.jpg"
+               alt="The ChefYum headquarters, a modern office building">
         </div>
       </div>
     </section>
 
-    <!-- Section 2: replace the hidden h2 with a real heading and the placeholder blocks with your content -->
     <section class="band tint" aria-labelledby="contacts-s2">
       <div class="wrap">
-        <h2 id="contacts-s2" class="sr-only">Contacts section 2</h2>
-        <div aria-hidden="true">
-        <div class="slot media"></div>
-        </div>
+        <h2 id="contacts-s2" class="section-title">Contact form</h2>
+        <form id="contact-form" class="box form-box" action="#" method="post">
+          <p class="form-note">Fields marked with <span class="req">*</span> are required.</p>
+
+          <div class="field">
+            <label for="cf-name">Name <span class="req" aria-hidden="true">*</span></label>
+            <input id="cf-name" name="name" type="text" autocomplete="name" required
+                   aria-describedby="cf-name-error">
+            <p id="cf-name-error" class="error-msg"></p>
+          </div>
+
+          <div class="field">
+            <label for="cf-email">Email <span class="req" aria-hidden="true">*</span></label>
+
+            <input id="cf-email" name="email" type="email" autocomplete="email" required
+                   pattern="[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}"
+                   aria-describedby="cf-email-error">
+            <p id="cf-email-error" class="error-msg"></p>
+          </div>
+
+          <div class="field">
+            <label for="cf-message">Message <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="cf-message" name="message" rows="6" required
+                      aria-describedby="cf-message-error"></textarea>
+            <p id="cf-message-error" class="error-msg"></p>
+          </div>
+
+          <p class="form-note">By submitting this form, you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+
+          <button class="btn" type="submit">Send message</button>
+          <p id="form-status" class="form-status" role="status"></p>
+        </form>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap foot">
-      <div>
-        <a class="brand" href="index.html" aria-label="ChefYum – Home">
-          <span class="logo-slot" aria-hidden="true"></span>
-          <span class="brand-name" aria-hidden="true">ChefYum</span>
-        </a>
-      </div>
+<footer class="site-footer">
+  <div class="wrap foot">
 
-      <nav aria-labelledby="footer-pages">
-        <h2 id="footer-pages">Pages</h2>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="subscription.html">Subscription</a></li>
-          <li><a href="about-us.html">About Us</a></li>
-          <li><a href="contacts.html">Contacts</a></li>
-          <li><a href="products.html">Products</a></li>
-        </ul>
-      </nav>
-
-      <!-- Footer column 2: replace this slot with
-           <nav aria-labelledby="footer-col2"><h2 id="footer-col2">Heading</h2><ul><li><a href="page.html">Link</a></li></ul></nav> -->
-      <div class="slot" aria-hidden="true"></div>
-
-      <!-- Footer column 3: same pattern, use id="footer-col3" -->
-      <div class="slot" aria-hidden="true"></div>
-    </div>
-    <div class="wrap legal">© 2026 ChefYum</div>
-  </footer>
+    <nav aria-label="Footer">
+      <ul class="foot-links">
+        <li><a href="accessibility.html">Accessibility</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="sources.html">Sources and Licenses</a></li>
+        <li><a href="license.html">License</a></li>
+        <li><a href="imprint.html">Imprint</a></li>
+        <li><button type="button" class="foot-link-btn" data-cookie-settings hidden>Cookie settings</button></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap legal">© ChefYum 2026. All rights reserved.</div>
+</footer>
 
 </body>
 </html>

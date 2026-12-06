@@ -1,4 +1,3 @@
-// ChefYum – mobile menu toggle (keyboard accessible, Esc closes)
 (function () {
   document.documentElement.classList.add('js');
   var nav = document.getElementById('site-nav');

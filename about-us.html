@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About Us – ChefYum</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Inter:wght@400;500;600&display=swap">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/styles.css">
   <script>document.documentElement.classList.add('js');</script>
   <script src="js/menu.js" defer></script>
+  <script src="js/cookie-banner.js" defer></script>
+  <script src="js/story-hero.js" defer></script>
 </head>
 <body>
 
@@ -18,9 +18,7 @@
   <header class="site-header">
     <div class="wrap bar">
       <a class="brand" href="index.html" aria-label="ChefYum – Home">
-        <!-- LOGO: put <img src="images/logo.png" alt=""> inside this span and add class "has-logo".
-             alt stays empty because the link is already named "ChefYum – Home". -->
-        <span class="logo-slot" aria-hidden="true"></span>
+        <span class="logo-slot" aria-hidden="true"><img src="images/logo.svg" alt=""></span>
         <span class="brand-name" aria-hidden="true">ChefYum</span>
       </a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
@@ -40,70 +38,183 @@
   </header>
 
   <main id="main" tabindex="-1">
-    <div class="page-head"><div class="wrap"><h1>About Us</h1></div></div>
+    <div class="page-head"><div class="wrap"><h1>About ChefYum</h1></div></div>
 
-    <!-- Section 1: replace the hidden h2 with a real heading and the placeholder blocks with your content -->
-    <section class="band" aria-labelledby="about-us-s1">
-      <div class="wrap">
-        <h2 id="about-us-s1" class="sr-only">About Us section 1</h2>
-        <div aria-hidden="true">
-        <div class="hero">
-          <div class="slot media"></div>
-          <div class="slot text"><div class="line big"></div><div class="line"></div><div class="line"></div><div class="line short"></div></div>
+    <section class="story-hero" aria-labelledby="about-us-s1" data-paused="false">
+      <video class="story-hero-media" muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1">
+        <source src="images/food_motion.mp4" type="video/mp4">
+      </video>
+      <div class="wrap story-hero-inner">
+        <div class="story-panel">
+          <h2 id="about-us-s1" class="story-label">Our Story</h2>
+          <p>ChefYum was founded by Maxina Mustermann in 2026. Her mission is to help
+            people discover their passion for cooking and support them in eating healthier along the way.
+          </p>
         </div>
+        <button class="story-toggle" type="button" hidden>
+          <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>
+          <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+          <span class="story-toggle-text">Pause animation</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="about-us-info">
+      <div class="wrap">
+        <h2 id="about-us-info" class="section-title">Company information</h2>
+        <ul class="info-grid">
+          <li class="box info-tile">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/><path d="M16 9h2a2 2 0 0 1 2 2v10"/><path d="M2 21h20"/><path d="M8 7h4M8 11h4M8 15h4"/></svg>
+            </span>
+            <span class="contact-label">Company name</span>
+            <span class="info-value">ChefYum GmbH</span>
+          </li>
+          <li class="box info-tile">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            </span>
+            <span class="contact-label">Location</span>
+            <span class="info-value">Vienna, Austria</span>
+          </li>
+          <li class="box info-tile">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8"/><path d="M18 14.2a6.5 6.5 0 0 1 3.5 5.8"/></svg>
+            </span>
+            <span class="contact-label">Number of employees</span>
+            <span class="info-value">30+ team members</span>
+          </li>
+          <li class="box info-tile">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M5 8h14l-1 13H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+            </span>
+            <span class="contact-label">Sector</span>
+            <span class="info-value">Software / E-commerce</span>
+          </li>
+          <li class="box info-tile">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M21 12a9 9 0 0 1-15.5 6.2"/><path d="M3 12A9 9 0 0 1 18.5 5.8"/><path d="M18 2v4h-4"/><path d="M6 22v-4h4"/></svg>
+            </span>
+            <span class="contact-label">Business model</span>
+            <span class="info-value">Subscription</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="about-us-mission">
+      <div class="wrap">
+        <h2 id="about-us-mission" class="section-title">Our mission</h2>
+        <div class="prose">
+          <p>
+            Our mission here at ChefYum is to provide nutrition plans, step-by-step recipe guides, as well as
+             meal kits that combine fresh and healthy ingredients. Whether you're a beginner
+            or a professional, you'll always find a plan or recipe made for you. We aim to offer a
+            variety of meal kits to suit every taste and dietary preference.
+          </p>
         </div>
       </div>
     </section>
 
-    <!-- Section 2: replace the hidden h2 with a real heading and the placeholder blocks with your content -->
+    <section class="band" aria-labelledby="about-us-text">
+      <div class="wrap">
+        <h2 id="about-us-text" class="section-title">What is a trademark?</h2>
+        <div class="prose">
+          <figure class="quote">
+            <blockquote>
+              <p>A trademark is a recognizable name, word, phrase, symbol, or design that identifies 
+                 a particular company's product and cannot be used by another company without permission.</p>
+            </blockquote>
+            <figcaption>Source: based on
+              <a href="https://www.merriam-webster.com/dictionary/trademark">Merriam-Webster, “trademark”</a>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <section class="band tint" aria-labelledby="about-us-s2">
       <div class="wrap">
-        <h2 id="about-us-s2" class="sr-only">About Us section 2</h2>
-        <div aria-hidden="true">
-        <div class="section-title"></div><div class="grid3"><div class="slot wide"></div><div class="slot wide"></div><div class="slot wide"></div></div>
+        <h2 id="about-us-s2" class="section-title">Our Trademarks</h2>
+        <div class="grid3 marks">
+          <div class="box">
+            <h3>Word mark</h3>
+            <p class="mark-sample">ChefYum</p>
+            <p>
+              Our word mark "ChefYum" combines two words. "Chef" stands for culinary
+              expertise. Not all of our customers are experienced cooks, but our meal kits
+              help them take their first steps in the kitchen and feel confident like real
+              chefs along the way. "Yum" captures the delicious results we want every
+              customer to enjoy, no matter their skill level.
+            </p>
+          </div>
+          <div class="box">
+            <h3>Image mark</h3>
+            <img class="mark-logo" src="images/logo.svg"
+                 alt="ChefYum image mark: a light blue bowl filled with green salad, red peppers and tomatoes">
+            <p>
+              Our image mark shows a bowl overflowing with fresh green salad. It hints at
+              the healthy nature of our meals and also shows one of the many dishes our
+              customers can learn to cook.
+            </p>
+          </div>
+          <div class="box">
+            <h3>Color mark</h3>
+            <p class="mark-sample">ChefYum Green and Pure White</p>
+            <p>Our color mark represents health, harmony and confidence. The deep ChefYum Green (#14532d)
+              stands for fresh, healthy ingredients, while Pure White (#ffffff) reflects a clean, calm
+              kitchen.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Section 3: replace the hidden h2 with a real heading and the placeholder blocks with your content -->
-    <section class="band" aria-labelledby="about-us-s3">
+    <section class="band" aria-labelledby="about-us-nice">
       <div class="wrap">
-        <h2 id="about-us-s3" class="sr-only">About Us section 3</h2>
-        <div aria-hidden="true">
-        <div class="section-title"></div><div class="grid4"><div class="slot card"><div class="thumb"></div><div class="body"><div class="line mid"></div></div></div><div class="slot card"><div class="thumb"></div><div class="body"><div class="line mid"></div></div></div><div class="slot card"><div class="thumb"></div><div class="body"><div class="line mid"></div></div></div><div class="slot card"><div class="thumb"></div><div class="body"><div class="line mid"></div></div></div></div>
+        <h2 id="about-us-nice" class="section-title">Nice Classification</h2>
+        <div class="prose">
+          <p>Our trademarks are assigned to the following Nice classes:</p>
+          <ul>
+            <li><b>Class 9 – Software:</b> computer software; software for recipe management, meal planning and nutrition tracking.</li>
+            <li><b>Class 35 – Online retail:</b> Online retail services relating to computer software and
+              software subscriptions.</li>
+            <li><b>Class 42 – SaaS:</b> Software as a service (SaaS); providing temporary use of non-downloadable
+              online software for recipe management, meal planning and nutrition tracking; cloud-based cooking
+              and nutrition planning services.</li>
+          </ul>
         </div>
       </div>
     </section>
+
+  <section class="band" aria-labelledby="about-us-notice">
+    <div class="wrap">
+      <div class="notice">
+        <h2 id="about-us-notice" class="section-title">Trademark Notice</h2>
+        <p>The word mark "ChefYum", the ChefYum salad bowl logo and the color mark
+          "ChefYum Green and Pure White" are trademarks of ChefYum GmbH, Gewürzgasse 21, 1060 Wien. They may not be used without permission. If you would like
+          to use our brand, for example for a partnership,
+          please get in touch via our <a href="contacts.html">contact page</a>.</p>
+      </div>
+    </div>
+  </section>
+
   </main>
 
   <footer class="site-footer">
     <div class="wrap foot">
-      <div>
-        <a class="brand" href="index.html" aria-label="ChefYum – Home">
-          <span class="logo-slot" aria-hidden="true"></span>
-          <span class="brand-name" aria-hidden="true">ChefYum</span>
-        </a>
-      </div>
 
-      <nav aria-labelledby="footer-pages">
-        <h2 id="footer-pages">Pages</h2>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="subscription.html">Subscription</a></li>
-          <li><a href="about-us.html">About Us</a></li>
-          <li><a href="contacts.html">Contacts</a></li>
-          <li><a href="products.html">Products</a></li>
+      <nav aria-label="Footer">
+        <ul class="foot-links">
+          <li><a href="accessibility.html">Accessibility</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="sources.html">Sources and Licenses</a></li>
+          <li><a href="license.html">License</a></li>
+          <li><a href="imprint.html">Imprint</a></li>
+          <li><button type="button" class="foot-link-btn" data-cookie-settings hidden>Cookie settings</button></li>
         </ul>
       </nav>
-
-      <!-- Footer column 2: replace this slot with
-           <nav aria-labelledby="footer-col2"><h2 id="footer-col2">Heading</h2><ul><li><a href="page.html">Link</a></li></ul></nav> -->
-      <div class="slot" aria-hidden="true"></div>
-
-      <!-- Footer column 3: same pattern, use id="footer-col3" -->
-      <div class="slot" aria-hidden="true"></div>
     </div>
-    <div class="wrap legal">© 2026 ChefYum</div>
+    <div class="wrap legal">© ChefYum 2026. All rights reserved.</div>
   </footer>
 
 </body>

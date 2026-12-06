@@ -4,12 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Home – ChefYum</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Inter:wght@400;500;600&display=swap">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/styles.css">
   <script>document.documentElement.classList.add('js');</script>
   <script src="js/menu.js" defer></script>
+  <script src="js/cookie-banner.js" defer></script>
 </head>
 <body>
 
@@ -18,9 +17,7 @@
   <header class="site-header">
     <div class="wrap bar">
       <a class="brand" href="index.html" aria-label="ChefYum – Home">
-        <!-- LOGO: put <img src="images/logo.png" alt=""> inside this span and add class "has-logo".
-             alt stays empty because the link is already named "ChefYum – Home". -->
-        <span class="logo-slot" aria-hidden="true"></span>
+        <span class="logo-slot" aria-hidden="true"><img src="images/logo.svg" alt=""></span>
         <span class="brand-name" aria-hidden="true">ChefYum</span>
       </a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
@@ -40,80 +37,73 @@
   </header>
 
   <main id="main" tabindex="-1">
-    <div class="page-head"><div class="wrap"><h1>Home</h1></div></div>
+    <h1 class="sr-only">ChefYum – Home</h1>
 
-    <!-- Section 1: replace the hidden h2 with a real heading and the placeholder blocks with your content -->
     <section class="band" aria-labelledby="home-s1">
       <div class="wrap">
-        <h2 id="home-s1" class="sr-only">Home section 1</h2>
-        <div aria-hidden="true">
         <div class="hero">
-          <div class="slot text"><div class="line big"></div><div class="line mid"></div><div class="line short"></div><div class="pill"></div></div>
-          <div class="slot media"></div>
-        </div>
+          <div>
+            <h2 id="home-s1" class="hero-title">ChefYum - the quick, easy and healthy cooking app.</h2>
+            <p>Helping you plan, cook and track your meals with our app since 2026</p>
+            <p><a class="btn" href="subscription.html">See our plans</a></p>
+          </div>
+          <img class="media media-lower" src="images/pasta.jpg"
+               alt="Two plates of fusilli and wholegrain penne with a creamy tomato sauce, vegetables, chickpeas and grated cheese">
         </div>
       </div>
     </section>
 
-    <!-- Section 2: replace the hidden h2 with a real heading and the placeholder blocks with your content -->
     <section class="band tint" aria-labelledby="home-s2">
       <div class="wrap">
-        <h2 id="home-s2" class="sr-only">Home section 2</h2>
-        <div aria-hidden="true">
-        <div class="section-title"></div><div class="grid3"><div class="slot card"><div class="thumb"></div><div class="body"><div class="line mid"></div><div class="line "></div></div></div><div class="slot card"><div class="thumb"></div><div class="body"><div class="line mid"></div><div class="line "></div></div></div><div class="slot card"><div class="thumb"></div><div class="body"><div class="line mid"></div><div class="line "></div></div></div></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 3: replace the hidden h2 with a real heading and the placeholder blocks with your content -->
-    <section class="band" aria-labelledby="home-s3">
-      <div class="wrap">
-        <h2 id="home-s3" class="sr-only">Home section 3</h2>
-        <div aria-hidden="true">
-        <div class="section-title"></div><div class="split"><div class="slot tall"></div><div class="slot tall"></div></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 4: replace the hidden h2 with a real heading and the placeholder blocks with your content -->
-    <section class="band tint" aria-labelledby="home-s4">
-      <div class="wrap">
-        <h2 id="home-s4" class="sr-only">Home section 4</h2>
-        <div aria-hidden="true">
-        <div class="slot wide"></div>
-        </div>
+        <h2 id="home-s2" class="section-title">How ChefYum works</h2>
+        <ol class="grid3 kits steps">
+          <li class="card kit">
+            <span class="kit-icon" aria-hidden="true">🛒</span>
+            <div class="body">
+              <span class="step-no">Step 1</span>
+              <h3>Choose your meal kit</h3>
+              <p>Pick one of our six meal kits, from Classic to Vegan, and choose your plan.
+                Start with a 1-month free trial.</p>
+            </div>
+          </li>
+          <li class="card kit">
+            <span class="kit-icon" aria-hidden="true">📦</span>
+            <div class="body">
+              <span class="step-no">Step 2</span>
+              <h3>Delivered to your door</h3>
+              <p>Every week, fresh and pre-portioned ingredients arrive at your home.
+                No shopping, no food waste.</p>
+            </div>
+          </li>
+          <li class="card kit">
+            <span class="kit-icon" aria-hidden="true">👩‍🍳</span>
+            <div class="body">
+              <span class="step-no">Step 3</span>
+              <h3>Cook with the app</h3>
+              <p>Follow the step-by-step recipes in the ChefYum app and keep track of your
+                nutrition along the way.</p>
+            </div>
+          </li>
+        </ol>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap foot">
-      <div>
-        <a class="brand" href="index.html" aria-label="ChefYum – Home">
-          <span class="logo-slot" aria-hidden="true"></span>
-          <span class="brand-name" aria-hidden="true">ChefYum</span>
-        </a>
-      </div>
 
-      <nav aria-labelledby="footer-pages">
-        <h2 id="footer-pages">Pages</h2>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="subscription.html">Subscription</a></li>
-          <li><a href="about-us.html">About Us</a></li>
-          <li><a href="contacts.html">Contacts</a></li>
-          <li><a href="products.html">Products</a></li>
+      <nav aria-label="Footer">
+        <ul class="foot-links">
+          <li><a href="accessibility.html">Accessibility</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="sources.html">Sources and Licenses</a></li>
+          <li><a href="license.html">License</a></li>
+          <li><a href="imprint.html">Imprint</a></li>
+          <li><button type="button" class="foot-link-btn" data-cookie-settings hidden>Cookie settings</button></li>
         </ul>
       </nav>
-
-      <!-- Footer column 2: replace this slot with
-           <nav aria-labelledby="footer-col2"><h2 id="footer-col2">Heading</h2><ul><li><a href="page.html">Link</a></li></ul></nav> -->
-      <div class="slot" aria-hidden="true"></div>
-
-      <!-- Footer column 3: same pattern, use id="footer-col3" -->
-      <div class="slot" aria-hidden="true"></div>
     </div>
-    <div class="wrap legal">© 2026 ChefYum</div>
+    <div class="wrap legal">© ChefYum 2026. All rights reserved.</div>
   </footer>
 
 </body>
